@@ -1,0 +1,23 @@
+[project]
+name = "codedoc"
+version = "0.1.0"
+description = "CLI tool to generate project documentation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+docx = ["python-docx>=1.1.0"]
+
+[project.scripts]
+codedoc = "codedoc.cli:main"
+
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
